@@ -7,8 +7,8 @@
     <meta name="description" content="Play Modern Jetstrike 2D online. Fast-paced 2D tactical combat with jet boots flight, projectile ballistics, 3-tier arena, and intense CTF team matches." />
     <meta name="theme-color" content="#060911" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <script type="module" crossorigin src="./assets/main-_X6v4L4x.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/style-Cb4YiwaO.css">
+    <script type="module" crossorigin src="./assets/main-BQlwDknx.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/style-Z08DhrxN.css">
   </head>
   <body class="arena-body">
     <!-- Streamlined Header for Pure Game Arena -->
@@ -61,27 +61,40 @@
 
             <!-- Surrounding Action Cluster (Call of Duty Mobile layout) -->
             <div class="touch-btn-cluster">
-              <button id="touch-btn-jet" class="t-btn t-jet" title="Jet Boost (Fly / Somersault)">
-                <span class="t-icon">🚀</span>
-                <span class="t-label">BOOST</span>
+              <button id="touch-btn-jet" class="t-btn t-jet" title="Jet Boost">
+                <span class="t-label">JET</span>
               </button>
-              <button id="touch-btn-jump" class="t-btn t-jump" title="Jump / Vault">
-                <span class="t-icon">⬆️</span>
+              <button id="touch-btn-jump" class="t-btn t-jump" title="Jump">
+                <span class="t-label">JMP</span>
               </button>
               <button id="touch-btn-prone" class="t-btn t-prone" title="Prone / Crouch">
-                <span class="t-icon">🧎</span>
+                <span class="t-label">PRN</span>
               </button>
-              <button id="touch-btn-grenade" class="t-btn t-grenade" title="Grenade (Hold to charge)">
-                <span class="t-icon">💣</span>
+              <button id="touch-btn-grenade" class="t-btn t-grenade" title="Grenade">
+                <span class="t-label">FRG</span>
               </button>
-              <button id="touch-btn-reload" class="t-btn t-reload" title="Reload Weapon">
-                <span class="t-icon">🔄</span>
+              <button id="touch-btn-reload" class="t-btn t-reload" title="Reload">
+                <span class="t-label">RLD</span>
               </button>
-              <button id="touch-btn-weapon" class="t-btn t-weapon" title="Switch Weapon">
-                <span class="t-icon">🔀</span>
+              <button id="touch-btn-weapon" class="t-btn t-weapon" title="Primary Weapon">
+                <span class="t-label">WEP</span>
+              </button>
+              <button id="touch-btn-sec" class="t-btn t-sec" title="Secondary Weapon">
+                <span class="t-label">SEC</span>
               </button>
             </div>
           </div>
+        </div>
+
+        <!-- Castle Siege Troop & Fortress Command Bar -->
+        <div id="siege-buy-bar" class="siege-buy-bar" style="display: none;">
+          <span id="siege-gold-display" class="siege-gold-badge">150G</span>
+          <button class="siege-buy-btn" data-unit="rifleman" type="button">[Z] RIFLE <b>60G</b></button>
+          <button class="siege-buy-btn" data-unit="breacher" type="button">[C] BREACH <b>90G</b></button>
+          <button class="siege-buy-btn" data-unit="heavy" type="button">[V] SAW <b>140G</b></button>
+          <button class="siege-buy-btn" data-unit="sniper" type="button">[B] SNIPER <b>130G</b></button>
+          <button class="siege-buy-btn" data-unit="demolisher" type="button">[N] RPG <b>180G</b></button>
+          <button id="siege-repair-btn" class="siege-buy-btn siege-repair" type="button">[H] REPAIR <b>200G</b></button>
         </div>
 
         <!-- Mobile Landscape Orientation Enforcer Overlay -->
@@ -152,6 +165,10 @@
                     <button class="menu-btn mode-btn cvc-highlight" data-mode="cvc">
                       <span class="btn-primary-text">AI SIMULATION</span>
                       <span class="btn-sub-label">Spectator Diagnostics</span>
+                    </button>
+                    <button class="menu-btn mode-btn siege-highlight" data-mode="siege">
+                      <span class="btn-primary-text">CASTLE SIEGE</span>
+                      <span class="btn-sub-label">Fortress TD &amp; Troops</span>
                     </button>
                   </div>
                 </div>
